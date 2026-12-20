@@ -3,13 +3,17 @@
 ![Me](assets/bio-photo.webp)
 
 I'm an unashamed nerd living in the UK.
-For work I'm an Architect, Principal Engineer, and Tech Lead specialising in AWS.
+For work I'm a Cloud and Systems Architect, Principal Engineer, and Tech Lead specialising
+primarily in AWS although I'm comfortable working with Azure and on-premises infrastructure.
 
 My background is in networking and server infrastructure covering both Linux and Windows
 as well as wired and wireless networking, switching routing and network security.
 
-I build tools focused on DevOps and System Administration primarily with bash, python
-and PowerShell but also dabble with go when I get the chance.
+I build tools focused on DevOps and System Administration primarily with `bash`, `python`
+and `PowerShell` but also dabble with `go` when I get the chance.
+
+Check out [my websites](#my-websites) where I shared my experiences on my blog and the tools
+I build through [Shell Tools](https://shelltools.pro/).
 
 ## My websites
 
@@ -19,7 +23,7 @@ and PowerShell but also dabble with go when I get the chance.
 ## What I work with
 
 - Cloud: AWS, Azure
-- Infrastructure: Virtualisation, Hyper-V, Proxmox, VMware
+- Virtualisation: Hyper-V, Proxmox, VMware
 - Server OS: Windows, Red Hat (RHEL), Amazon Linux, Ubuntu
 - Desktop OS: Fedora, Pop!_OS, Windows, Ubuntu, Omarchy
 - Infrastructure as Code: Terraform, Tofu, Ansible
@@ -29,6 +33,7 @@ and PowerShell but also dabble with go when I get the chance.
 ## Projects
 
 - [bash-logger](https://github.com/GingerGraham/bash-logger): logging library for Bash scripts
+- [workbench](https://github.com/GingerGraham/workbench-core): a modular shell environment framework
 
 ## Contact
 
