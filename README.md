@@ -32,8 +32,8 @@ I build through [Shell Tools](https://shelltools.pro/).
 
 ## Projects
 
-- [bash-logger](https://github.com/GingerGraham/bash-logger): logging library for Bash scripts
-- [workbench](https://github.com/GingerGraham/workbench-core): a modular shell environment framework
+- [bash-logger](https://shelltools.pro/products/shell-scripting/bash-logger/): logging library for shell tools and scripts
+- [workbench](https://shelltools.pro/products/shell-scripting/workbench/): a modular shell environment framework
 
 ## Contact
 
