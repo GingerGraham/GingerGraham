@@ -12,7 +12,7 @@ as well as wired and wireless networking, switching routing and network security
 I build tools focused on DevOps and System Administration primarily with `bash`, `python`
 and `PowerShell` but also dabble with `go` when I get the chance.
 
-Check out [my websites](#my-websites) where I shared my experiences on my blog and the tools
+Check out [my websites](#my-websites) where I share my experiences on my blog and the tools
 I build through [Shell Tools](https://shelltools.pro/).
 
 ## My websites
